@@ -1,0 +1,32 @@
+# Privacy Policy for SyncPlay
+
+**App Name:** SyncPlay  
+**Package Name:** `in.encrust.syncplay`  
+**Effective Date:** December 31, 2026  
+
+SyncPlay is a simple, offline-first music and video player that plays local media files selected directly by you. Your privacy is important to us.
+
+## 1. Information We Collect
+**We do not collect, store, or transmit any personal data or media files.**
+
+SyncPlay does not:
+- Require an account or login
+- Upload or scan your media library in the background
+- Use analytics, crash reporting, or advertising SDKs
+- Share or sell any data to third parties
+
+## 2. Permissions We Use
+**SyncPlay requires no special Android permissions.** It uses Android's built-in system file picker (Storage Access Framework) so you choose exactly which audio or video file to play.
+
+## 3. Third-Party Services
+SyncPlay does not integrate with any third-party advertising, analytics, or tracking services.
+
+## 4. Children's Privacy
+SyncPlay does not knowingly collect any personal information from children or any other users.
+
+## 5. Changes to This Privacy Policy
+We may update this privacy policy from time to time. Any changes will be posted on this page with an updated effective date.
+
+## 6. Contact Us
+If you have any questions about this privacy policy, please contact us at:  
+**Email:** encrustace@gmail.com
